@@ -10,4 +10,9 @@ FOLDERS
       <li><a href="https://github.com/eBetApp/eBet/wiki/App---Navigation">Navigation</a></li>
     </ul>
   </li>
+  <li>Transverse
+    <ul>
+      <li><a href="https://github.com/eBetApp/eBet/wiki/Lerna-commands">Lerna</a></li>
+    </ul>
+  </li>
 </ul>
