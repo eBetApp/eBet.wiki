@@ -1,3 +1,7 @@
+## BUILD IMAGES
+* docker build -f Dockerfile.dev .
+* docker build -f Dockerfile .
+
 ## RUN THIS APP WITH DOCKER
 
 ### Run the app in dev mode
