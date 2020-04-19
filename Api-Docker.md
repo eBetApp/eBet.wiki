@@ -2,13 +2,13 @@
 
 ### Run the app in dev mode
 
-Build image : `docker build -f Dockerfile.dev .`
-From app folder in Docker CLI, run command `docker-compose -f docker-compose.dev.yml up`.
+- Build image : `docker build -f Dockerfile.dev .`
+- From app folder in Docker CLI, run command `docker-compose -f docker-compose.dev.yml up`.
 
 ### Run the app in prod mod
 
-Build image : `docker build -f Dockerfile .`
-From app folder in Docker CLI, run command `docker-compose up`.
+- Build image : `docker build -f Dockerfile .`
+- From app folder in Docker CLI, run command `docker-compose up`.
 
 ### Run all app's tests
 
