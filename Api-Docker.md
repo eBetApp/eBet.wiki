@@ -9,6 +9,7 @@ docker-compose down
 # Run
 docker-compose up --force-recreate
 `docker-compose -f docker-compose.dev.yml up`
+# Test it on port 3001 !
 ```
 
 ### Run the app in prod mod
@@ -20,6 +21,7 @@ docker-compose down
 # Run
 docker-compose up --force-recreate
 `docker-compose -f docker-compose up`
+# Test it on port 3001 !
 ```
 
 ### Run all app's tests
